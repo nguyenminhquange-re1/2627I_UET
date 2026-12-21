@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-vhy4ffmu\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #2 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-0tfsn727\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #3 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-src9tqkd\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #4 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-9ci00h1e\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #5 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-aqg2sauq\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #6 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-b7tsd8zx\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #7 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-ny28a13t\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #8 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-mricdh51\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #9 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-_ouihin1\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #10 ===
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-ckqi9lcw\main.py", line 4
+    n,k=map(int,input().split())
+IndentationError: expected an indented block after 'for' statement on line 3

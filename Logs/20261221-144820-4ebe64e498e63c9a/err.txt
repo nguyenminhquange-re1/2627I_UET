@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-25z77ybi\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-h7nsq5nq\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-6dzmia4t\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-bgzfnr3e\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-46xgiwjw\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-sw9xc8hq\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-pxee5f_x\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-9hngi0s3\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-n4oubyja\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-d8deicma\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'

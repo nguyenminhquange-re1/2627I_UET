@@ -1,0 +1,63 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-s1n3fn99\main.py", line 17, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-s1n3fn99\main.py", line 12, in is_isomorphic
+    if s[k]!=None:
+       ^
+NameError: name 's' is not defined. Did you mean: 's1'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-icp_aubi\main.py", line 17, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-icp_aubi\main.py", line 12, in is_isomorphic
+    if s[k]!=None:
+       ^
+NameError: name 's' is not defined. Did you mean: 's1'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-q79th8p5\main.py", line 17, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-q79th8p5\main.py", line 12, in is_isomorphic
+    if s[k]!=None:
+       ^
+NameError: name 's' is not defined. Did you mean: 's1'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-zfr3h2w8\main.py", line 17, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-zfr3h2w8\main.py", line 12, in is_isomorphic
+    if s[k]!=None:
+       ^
+NameError: name 's' is not defined. Did you mean: 's1'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-qwc5c77k\main.py", line 17, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-qwc5c77k\main.py", line 12, in is_isomorphic
+    if s[k]!=None:
+       ^
+NameError: name 's' is not defined. Did you mean: 's1'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-5diq1vw1\main.py", line 17, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-5diq1vw1\main.py", line 12, in is_isomorphic
+    if s[k]!=None:
+       ^
+NameError: name 's' is not defined. Did you mean: 's1'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-otje15an\main.py", line 17, in <module>
+    print(is_isomorphic(a, b))
+          ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-otje15an\main.py", line 12, in is_isomorphic
+    if s[k]!=None:
+       ^
+NameError: name 's' is not defined. Did you mean: 's1'?

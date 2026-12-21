@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-2un9813s\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-2un9813s\main.py", line 3, in classifyNumber
+    if sum==1: return -1
+       ^^^
+UnboundLocalError: cannot access local variable 'sum' where it is not associated with a value
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-0pbdfdne\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-0pbdfdne\main.py", line 3, in classifyNumber
+    if sum==1: return -1
+       ^^^
+UnboundLocalError: cannot access local variable 'sum' where it is not associated with a value
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-_dodsaj4\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-_dodsaj4\main.py", line 3, in classifyNumber
+    if sum==1: return -1
+       ^^^
+UnboundLocalError: cannot access local variable 'sum' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-hi_iwbfc\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-hi_iwbfc\main.py", line 3, in classifyNumber
+    if sum==1: return -1
+       ^^^
+UnboundLocalError: cannot access local variable 'sum' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-tvaijytb\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-tvaijytb\main.py", line 3, in classifyNumber
+    if sum==1: return -1
+       ^^^
+UnboundLocalError: cannot access local variable 'sum' where it is not associated with a value
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-2henrlit\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-2henrlit\main.py", line 3, in classifyNumber
+    if sum==1: return -1
+       ^^^
+UnboundLocalError: cannot access local variable 'sum' where it is not associated with a value
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-kufkoboz\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-kufkoboz\main.py", line 3, in classifyNumber
+    if sum==1: return -1
+       ^^^
+UnboundLocalError: cannot access local variable 'sum' where it is not associated with a value
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-r1gvpzxk\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-r1gvpzxk\main.py", line 3, in classifyNumber
+    if sum==1: return -1
+       ^^^
+UnboundLocalError: cannot access local variable 'sum' where it is not associated with a value

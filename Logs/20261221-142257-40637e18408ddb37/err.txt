@@ -1,0 +1,70 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-ozaemgq2\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-ozaemgq2\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-jyrzy0sf\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-jyrzy0sf\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-6dmkr8qy\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-6dmkr8qy\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-pazljebk\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-pazljebk\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-phtlu230\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-phtlu230\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-pndovmbr\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-pndovmbr\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-_fdj9gkh\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-_fdj9gkh\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-vha97069\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-vha97069\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-ac0qxq5y\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-ac0qxq5y\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-qbwze_us\main.py", line 9, in <module>
+    sum=tong(i)
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-qbwze_us\main.py", line 4, in tong
+    sum+=i
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'

@@ -1,0 +1,45 @@
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-fa64z9mq\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-fa64z9mq\main.py", line 6, in classifyNumber
+    for i in range(2,int(sqrt(n)+1)):
+                         ~~~~^^^
+ValueError: expected a nonnegative input, got -1.0
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-9t1m5qy6\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-9t1m5qy6\main.py", line 6, in classifyNumber
+    for i in range(2,int(sqrt(n)+1)):
+                         ~~~~^^^
+ValueError: expected a nonnegative input, got -1.0
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-eccjmpk2\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-eccjmpk2\main.py", line 6, in classifyNumber
+    for i in range(2,int(sqrt(n)+1)):
+                         ~~~~^^^
+ValueError: expected a nonnegative input, got -1.0
+=== #30 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-_kj81fc6\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-_kj81fc6\main.py", line 6, in classifyNumber
+    for i in range(2,int(sqrt(n)+1)):
+                         ~~~~^^^
+ValueError: expected a nonnegative input, got -1.0
+=== #38 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-7h7ym1tf\main.py", line 16, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-7h7ym1tf\main.py", line 6, in classifyNumber
+    for i in range(2,int(sqrt(n)+1)):
+                         ~~~~^^^
+ValueError: expected a nonnegative input, got -1.0

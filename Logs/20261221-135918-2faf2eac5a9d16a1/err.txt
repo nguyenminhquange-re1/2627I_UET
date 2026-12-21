@@ -1,0 +1,9 @@
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-eexdvc73\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-eexdvc73\main.py", line 5, in classifyNumber
+    for i in range(2,int(sqrt(n)+1)):
+                         ~~~~^^^
+ValueError: expected a nonnegative input, got -1.0

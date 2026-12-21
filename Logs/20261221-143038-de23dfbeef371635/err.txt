@@ -1,0 +1,120 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-cahcdz5e\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-um4kd92p\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-206ri46m\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-brumh8b3\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-yl2lztzq\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-txye_r28\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-a0zu6ctw\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-cgauth0h\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-gpngvntw\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-wrfrw7hz\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-wj27lqb4\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-g0jkynqg\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-w8at9ya7\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-3bqc83b0\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-wvg0tirr\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-qmlg5j58\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-_1hgx9tf\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-qhzxf8p5\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-ybrwj4u4\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-b709ets1\main.py", line 10, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'

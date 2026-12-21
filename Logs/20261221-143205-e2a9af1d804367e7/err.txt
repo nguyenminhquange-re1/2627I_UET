@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-cmejiyrs\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-6usllfex\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-gox9ymzs\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-7a0u30co\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-kb87d7mn\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-g59a24pu\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-xskhzn8v\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-wd877bhv\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-g9j_0wq2\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\QUANG\AppData\Local\Temp\py-run-zalfdgml\main.py", line 10, in <module>
+    b=dict(sorted(d.values))
+           ~~~~~~^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
